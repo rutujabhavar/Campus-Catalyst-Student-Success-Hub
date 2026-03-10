@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Fonts Awesome CDN-->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+     <!-- favicon Icon -->
+     <link rel="icon" href="../assests/img1.png">                   
+    <title>CampusCatalyst - Study Planner</title>
+
+    <!--CSS Linked-->
+     <link rel="stylesheet" href="../CSS FILES/studyplanner.css"> 
+    
+
+     <!-- Gooogle Fonts Links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+
+
+ <!-- HEADER -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="../assests/img1.png" alt="CampusCatalyst Logo">
+      <h1>CampusCatalyst</h1>
+    </div>
+
+    <nav>
+      <a href="../HTML FILES/welcome.html">Dashboard</a>
+      <a href="../HTML FILES/visitingpage.html">Logout</a>
+    </nav> 
+
+    </header>
+    
+
+
+  <!-- STUDY PLANNER DASHBOARD -->
+  <div class="planner-dashboard">
+
+   
+
+   <div class="h2"><h2>📚 Study Planner </h2></div> 
+    <p>Plan your studies efficiently and track your progress daily and weekly.</p>
+
+    <!-- CARDS CONTAINER -->
+    <div class="planner-cards">
+
+      <!-- Daily Timetable -->
+      <div class="card">
+        <div class="card-header">Daily Timetable</div>
+        <ul class="timetable">
+          <li>08:00 - 09:00: Math Practice</li>
+          <li>09:15 - 10:15: Physics Revision</li>
+          <li>10:30 - 11:30: English Writing</li>
+          <li>11:45 - 12:30: Break / Snack</li>
+        </ul>
+      </div>
+
+      <!-- Weekly Schedule -->
+      <div class="card">
+        <div class="card-header">Weekly Schedule</div>
+        <ul class="weekly-schedule">
+          <li>Mon: Math, Physics</li>
+          <li>Tue: Chemistry, Biology</li>
+          <li>Wed: English, Computer Science</li>
+          <li>Thu: Math, Physics</li>
+          <li>Fri: Revision & Practice</li>
+          <li>Sat: Mock Tests</li>
+          <li>Sun: Rest / Self-study</li>
+        </ul>
+      </div>
+
+      <!-- Study Tips -->
+      <div class="card">
+        <div class="card-header">Study Tips</div>
+        <ul class="study-tips">
+          <li>Use Pomodoro Technique: 25 min focus + 5 min break.</li>
+          <li>Prioritize difficult topics first.</li>
+          <li>Take short breaks to refresh your mind.</li>
+          <li>Practice past papers regularly.</li>
+        </ul>
+      </div>
+
+      <!--PROGRESS TRACKER-->
+      <div class="card">
+  <div class="card-header">Progress Tracker</div>
+  <ul class="progress-list">
+    <li>Math Practice <span class="progress-bar"><span style="width: 70%"></span></span></li>
+    <li>Physics Revision <span class="progress-bar"><span style="width: 50%"></span></span></li>
+  </ul>
+</div>
+
+      <!-- Calendar -->
+      <div class="card">
+        <div class="card-header">Calendar</div>
+        <div class="calendar">
+          <p>[Interactive calendar will go here]</p>
+          <small>(You can add JS calendar later)</small>
+        </div>
+      </div>
+    </div>
+</div>
+  
+ <!--JS LINKED-->
+<script src="../JS/main.js"></script>
+
+</body>
+</html>

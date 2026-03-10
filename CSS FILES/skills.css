@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+   background-color: #f4f7fc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap:20px;
+  margin-left: 20px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  
+}
+
+.logo h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  font-weight: 700;
+  color:  #1f2933;   /* classy dark blue */
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+
+/*Nav */
+.navbar {
+    width: 100%;
+    background-color:  #d2e0ff;      /* Background color of navbar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed; /* Make it fixed at top */
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Make sure it stays above other content */
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* space between logo image and text */
+}
+
+.navbar .logo img {
+    width: 50px;  /* adjust logo size */
+    height: auto;
+}
+
+.navbar nav a {
+  color:   #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #1f2933; 
+}
+
+
+/* Header */
+.header {
+   
+    background-color: #007bff;
+   
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 24px;
+}
+
+.header nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+
+
+
+
+
+/* SECTION */
+.skills-section {
+margin-top: 70px;
+padding: 60px 8%;
+text-align: center;
+}
+
+.h2 {
+    color: rgb(0, 0, 0);
+    font-size:20px ;                                
+    transition: color 0.2s;
+}
+
+.h2:hover {
+  color: #2563eb;
+}
+
+
+.section-desc {
+  color: #555;
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.skill-card {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+   /* MAGIC PART */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;  /* pushes button to bottom */
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ICON */
+.skill-card i {
+  font-size: 40px;
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.skill-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.skill-card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* LINK */
+.skill-card a {
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 500;
+}
+
+.skill-card a:hover {
+  text-decoration: underline;
+}

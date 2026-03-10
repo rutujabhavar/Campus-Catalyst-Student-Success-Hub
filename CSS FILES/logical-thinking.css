@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+   background-color: #f4f7fc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap:20px;
+  margin-left: 20px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  
+}
+
+.logo h1 {
+    margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  font-weight: 700;
+  color:  #1f2933;   /* classy dark blue */
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+
+/*Nav */
+.navbar {
+    width: 100%;
+    background-color:  #d2e0ff;      /* Background color of navbar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed; /* Make it fixed at top */
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Make sure it stays above other content */
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* space between logo image and text */
+}
+
+.navbar .logo img {
+    width: 50px;  /* adjust logo size */
+    height: auto;
+}
+
+.navbar nav a {
+  color:   #fff;
+  margin-left: 20px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #1f2933; 
+}
+
+/*SECTIONS*/
+.exam-section {
+margin-top: 70px;
+padding: 60px 8%;
+text-align: center;
+position: relative; /* needed for positioning */
+}
+
+/* back arrow */
+.back-btn {
+  position: absolute;
+  top: 10px;
+  left: 2%;
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: 700;
+  color: #2563eb;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+.back-btn:hover {
+  color: rgb(0, 0, 0);
+}
+
+.h2 {
+    color: rgb(0, 0, 0);
+    font-size:20px ;                                
+    transition: color 0.2s;
+}
+
+.h2:hover {
+  color: #2563eb;
+}
+
+
+.subtitle {
+  color: #555;
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #333
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    /* MAGIC PART */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;  /* pushes button to bottom */
+    height: 120px; /* keeps all cards equal height */
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+.card h2 {
+    font-size: 15px;
+    color: #222;
+}
+
+/* View-Link style */
+.view-link {
+    text-decoration: none;
+    color: #4a90e2;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.view-link:hover {
+    color: #1f5fae;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* MODAL BACKGROUND */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+/* MODAL BOX */
+.modal-content {
+  background: #ecf3f8;
+  width: 90%;
+  max-width: 500px;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transform: translateY(50px);
+  opacity: 0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.modal.show .modal-content {
+  transform: translateY(0);
+  opacity: 3 ;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+  float: right;
+  font-size: 30px;
+  cursor: pointer;
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  
+}
+.close-btn:hover {
+  color: red ;
+}
+
+
+#modalText ul {
+  text-align: left;
+  padding-left: 20px;
+}
+
+#modalText li {
+  margin-bottom: 8px;
+}
+
+#modalTitle {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #333;
+}

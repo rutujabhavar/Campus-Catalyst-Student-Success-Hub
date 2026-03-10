@@ -1,0 +1,115 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eaf1ff, #f7fbff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* Main Container */
+.welcome-container {
+  max-width: 1100px;
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Welcome Text */
+.welcome-text h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: black
+}
+
+
+.welcome-text h1 span {
+  color: #007bff;
+}
+
+
+.welcome-text p {
+  font-size: 18px;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+/* Navigation Cards Grid */
+.nav-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* Individ Cards */
+.nav-card {
+  background-color: #ffffff;
+  padding: 30px 20px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.nav-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Content */
+.nav-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+/* Career card paragraph underline effect */
+.nav-card p {
+  display: inline-block;          /* required for underline sizing */
+  position: relative;
+}
+
+/* underline */
+.nav-card p::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: rgba(0, 123, 255, 0.4); /* light blue underline */
+  transition: width 0.3s ease;
+}
+
+/* show underline only when hovering on <p> */
+.nav-card p:hover::after {
+  width: 100%;
+  
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .welcome-text h1 {
+    font-size: 40px;
+  }
+
+  .welcome-text p {
+    font-size: 20px;
+  }
+}
